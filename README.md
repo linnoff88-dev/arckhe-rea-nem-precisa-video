@@ -1,8 +1,8 @@
 ï»¿# REA recria quase qualquer app? O detalhe que ninguêÂ©m conta
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -10,13 +10,13 @@ VêÂ­deo do ARCKHÉ AI (PT, 16:9, 1min36, formato viral): o REA (Reverse Eng
 
 - Assistir no YouTube: https://www.youtube.com/watch?v=QQFhiUch0kk
 - VersêÂ£o curta (reel 9:16): https://www.youtube.com/shorts/HwbWFVrWC4w
-- MP4 e legenda: [release video-v1.0.0](https://github.com/linnoff88-dev/rea-nem-precisa-video/releases/tag/video-v1.0.0)
+- MP4 e legenda: [release video-v1.0.0](https://github.com/linnoff88-dev/arckhe-rea-nem-precisa-video/releases/tag/video-v1.0.0)
 
 Cursos abertos e gratuitos: https://ARCKHÉ AI
 
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
