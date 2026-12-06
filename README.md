@@ -1,4 +1,4 @@
-[![arckhe-rea-nem-precisa-video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rea-nem-precisa-video/)
+[![arckhe-rea-nem-precisa-video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rea-nem-precisa-video/guia/)
 
 # REA recria quase qualquer app? O detalhe que ninguém conta
 
@@ -8,4 +8,4 @@ Vídeo do ARCKHÉ AI (PT, 16:9, 1min36, formato viral): o REA (Reverse Engineer 
 - Versão curta (reel 9:16): https://www.youtube.com/shorts/HwbWFVrWC4w
 - MP4 e legenda: [release video-v1.0.0](https://github.com/linnoff88-dev/arckhe-rea-nem-precisa-video/releases/tag/video-v1.0.0)
 
-Cursos abertos e gratuitos: https://linnoff88-dev.github.io/arckhe-rea-nem-precisa-video
+Cursos abertos e gratuitos: https://linnoff88-dev.github.io/arckhe-rea-nem-precisa-video/guia/
